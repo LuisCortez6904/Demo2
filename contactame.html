@@ -1,13 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Demo 2</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        h1{
+            font-family: 'Courier New', Courier, monospace;
+            color: aqua;
+
+        }
+        a{
+            font-family: 'Courier New', Courier, monospace;
+            color: aqua;
+        }
+        p{
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
 </head>
+
 <body bgcolor="green">
-    <table border="1" width="100%">
-        <tr style="background-color: rgb(66, 188, 49);" ><!--encabezado-->
+    <table  width="100%">
+        <tr style="background-color: rgb(66, 188, 49);"><!--encabezado-->
             <td>
                 <table border="1" width="100%">
                     <tr>
@@ -20,14 +40,25 @@
             </td>
         </tr>
         <tr><!--contenido-->
-            <td>Contáctame</td>
+            <td>
+                <h2>Datos de contacto</h2>
+                <div style="text-align: center;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14746.428118734178!2d-93.16351205487831!3d16.75423288009582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ecd9735b3d51db%3A0x580c762bd1d4ffc7!2sFacultad%20de%20Humanidades%20%5BCampus%20VI%5D%20%7C%20UNACH!5e0!3m2!1ses-419!2smx!4v1755915974754!5m2!1ses-419!2smx"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </td>
         </tr>
         <tr style="background-color: rgb(66, 206, 24);"><!--pie de pagina-->
-            <td><ul>
-                <li>&copy; Luis</li>
-                <li><a href="http://unach.mx">Unach oficial</a></li>
-            </ul></td>
+            <td>
+                <ul>
+                    <li>&copy; Luis</li>
+                    <li><a href="http://unach.mx">Unach oficial</a></li>
+                </ul>
+            </td>
         </tr>
     </table>
 </body>
+
 </html>
